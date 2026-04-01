@@ -16,43 +16,43 @@ console.log(menuDisplay);
 const menuData = {
   breakfast: [
     {
-      name: "Pancake Stack",
-      description: "Fluffy pancakes served with maple syrup",
+      name: "Dockside Pancake Stack",
+      description: "Fluffy pancakes served with warm maple syrup",
       price: "$8"
     },
     {
-      name: "Egg & Cheese Sandwich",
-      description: "Scrambled eggs and cheese on a toasted roll",
-      price: "$7"
+      name: "Smoked Salmon Egg & Cheese Roll",
+      description: "Scrambled eggs, smoked salmon, and melted cheese on a toasted roll",
+      price: "$9"
     },
     {
-      name: "Fruit Bowl",
+      name: "Sunrise Fruit Bowl",
       description: "Fresh seasonal fruit served chilled",
       price: "$6"
     }
   ],
   lunch: [
     {
-      name: "Classic Burger",
-      description: "Beef burger with fries",
+      name: "Mahi Sandwich",
+      description: "Grilled mahi mahi served on a toasted bun with fries",
+      price: "$13"
+    },
+    {
+      name: "Crispy Fish Caesar Wrap",
+      description: "Crispy fish, romaine, and Caesar dressing wrapped fresh",
       price: "$12"
     },
     {
-      name: "Chicken Caesar Wrap",
-      description: "Grilled chicken, romaine, and Caesar dressing",
-      price: "$11"
-    },
-    {
-      name: "Tomato Soup",
-      description: "Warm tomato soup with herbs",
-      price: "$7"
+      name: "New England Clam Chowder",
+      description: "Creamy clam chowder served hot with herbs",
+      price: "$8"
     }
   ],
   brunch: [
     {
-      name: "Chicken & Waffles",
-      description: "Crispy chicken with Belgian waffles",
-      price: "$14"
+      name: "Crab Cake & Waffles",
+      description: "Savory crab cakes served with golden waffles",
+      price: "$15"
     },
     {
       name: "Avocado Toast",
@@ -61,42 +61,42 @@ const menuData = {
     },
     {
       name: "Brunch Mimosa",
-      description: "Sparkling brunch favorite",
+      description: "A sparkling brunch favorite",
       price: "$9"
     }
   ],
   dinner: [
     {
-      name: "Grilled Salmon",
-      description: "Salmon served with rice and vegetables",
+      name: "Grilled Atlantic Salmon",
+      description: "Fresh salmon served with rice and seasonal vegetables",
       price: "$18"
     },
     {
-      name: "Steak Pasta",
-      description: "Sliced steak over creamy pasta",
+      name: "Garlic Shrimp Pasta",
+      description: "Tender shrimp served over creamy garlic pasta",
       price: "$19"
     },
     {
-      name: "Veggie Bowl",
-      description: "Roasted vegetables over quinoa",
+      name: "Seaside Veggie Bowl",
+      description: "Roasted vegetables over quinoa with a light citrus finish",
       price: "$15"
     }
   ],
   happyHour: [
     {
-      name: "Mini Sliders",
-      description: "Three mini burgers",
-      price: "$6"
-    },
-    {
-      name: "Loaded Fries",
-      description: "Fries topped with cheese and bacon",
+      name: "Mini Crab Sliders",
+      description: "Three mini crab sliders served fresh and hot",
       price: "$7"
     },
     {
-      name: "Mozzarella Sticks",
-      description: "Crispy sticks with marinara sauce",
-      price: "$6"
+      name: "Loaded Wharf Fries",
+      description: "Crispy fries topped with cheese and bacon",
+      price: "$7"
+    },
+    {
+      name: "Crispy Calamari",
+      description: "Lightly fried calamari served with marinara sauce",
+      price: "$8"
     }
   ],
   drinks: [
@@ -107,7 +107,7 @@ const menuData = {
     },
     {
       name: "Iced Coffee",
-      description: "Cold brew coffee over ice",
+      description: "Cold brew coffee served over ice",
       price: "$5"
     },
     {
